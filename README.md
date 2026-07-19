@@ -21,11 +21,12 @@ python -m venv .venv
 pip install -r requirements.txt
 cp .env.example .env   # if you don't already have a .env
 
-# API
+# API (creates tables on startup; or run: alembic upgrade head)
 uvicorn app.main:app --reload
 ```
 
 - Health: [http://localhost:8000/health](http://localhost:8000/health)
+- Product: [http://localhost:8000/product/{barcode}](http://localhost:8000/product/3017620422003)
 - Swagger: [http://localhost:8000/docs](http://localhost:8000/docs)
 
 ```bash
